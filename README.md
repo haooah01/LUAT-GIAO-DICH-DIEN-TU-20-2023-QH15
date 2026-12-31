@@ -1,5 +1,7 @@
 # LUAT GIAO DICH DIEN TU 20/2023/QH15
 
+- Nguon tham khao (Gemini Share): https://gemini.google.com/share/38027074fbfa703d5650ef504d3891f5?skid=f1f533f5-531d-49bc-b18e-1f8e5e14bc2f
+
 ## 0. TONG QUAN
 - So hieu: 20/2023/QH15
 - Ngay thong qua: 22/06/2023
@@ -112,3 +114,6 @@
   - Cham dut hieu luc Luat Giao dich dien tu 51/2005/QH11
 - Quy dinh chuyen tiep
   - Xu ly doi voi giay phep, chung thu chu ky so, giao dich da duoc cap/thiet lap truoc ngay 01/07/2024
+
+---
+- Link chia se: https://gemini.google.com/share/38027074fbfa703d5650ef504d3891f5?skid=f1f533f5-531d-49bc-b18e-1f8e5e14bc2f
